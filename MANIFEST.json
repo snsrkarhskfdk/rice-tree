@@ -1,0 +1,18 @@
+{
+  "package": "P04_V08_CODEX_MINIMAL_BUILD_PACK",
+  "entrypoint": "P04_V08_CODEX_ONE_FILE_EXECUTION_PACK.md",
+  "excluded_large_sources": [
+    "SPACE_MIND_VERCEL_RELEASE_v2(2).zip",
+    "P04_CANONICAL_HANDOFF_20260710(1).zip"
+  ],
+  "attach_separately_in_codex": true,
+  "included": [
+    "README_FIRST.md",
+    "P04_V08_CODEX_ONE_FILE_EXECUTION_PACK.md",
+    "inputs/DESIGN.md",
+    "inputs/P04_BUSINESS_PLAN_3PAGE_DRAFT_v0_1.md",
+    "inputs/P04_OFFICIAL_REQUIREMENTS_AND_SUBMISSION_CHECK_v1.md",
+    "inputs/Space_Mind_Patent_Landscape_SAFE_SUMMARY_2026-07-14.md",
+    "inputs/P04_V07_SAFETY_BASELINE.md"
+  ]
+}
